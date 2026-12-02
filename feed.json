@@ -7,6 +7,33 @@
 	"items": [
 		
 			{
+				"id": "http://cjhubbs.micro.blog/2026/12/02/days-in-the-garmin-cirqa/",
+				
+				"content_html": "<p>10 days in, the Garmin Cirqa is more or less what I was hoping for but not without its quirks.</p>\n<p>Apparently if you leave the Garmin Connect app on the Alarm Edit screen, even with alarms active, the active alarms will not trigger on the Cirqa.</p>\n<p>You can imagine how I figured that out this morning.</p>\n",
+				"content_text": "10 days in, the Garmin Cirqa is more or less what I was hoping for but not without its quirks.\n\nApparently if you leave the Garmin Connect app on the Alarm Edit screen, even with alarms active, the active alarms will not trigger on the Cirqa.\n\nYou can imagine how I figured that out this morning.\n",
+				"date_published": "2026-12-02T07:50:40-06:00",
+				"url": "https://chrishubbs.com/2026/12/02/days-in-the-garmin-cirqa/",
+				"tags": ["Microposts"]
+			},
+			{
+				"id": "http://cjhubbs.micro.blog/2026/12/01/i-dont-know-why-youre/",
+				"title": "I Don't Know Why You're Listening to This #39: Wish Lists",
+				"content_html": "<p>I&rsquo;m&hellip; not so good at actually using my wish lists.</p>\n<p><audio controls=\"controls\" src=\"https://chrishubbs.com/uploads/2026/2026-12-01-podcast-39.mp3\" preload=\"metadata\"></audio></p>\n<p><a href=\"https://chrishubbs.com/transcripts/2026/12/01/3447.html\" class=\"transcript_link\">Transcript</a></p>\n",
+				"content_text": "I'm... not so good at actually using my wish lists.\n\n<audio controls=\"controls\" src=\"https://chrishubbs.com/uploads/2026/2026-12-01-podcast-39.mp3\" preload=\"metadata\"></audio>\n\n<a href=\"https://chrishubbs.com/transcripts/2026/12/01/3447.html\" class=\"transcript_link\">Transcript</a>\n",
+				"date_published": "2026-12-01T07:49:25-06:00",
+				"url": "https://chrishubbs.com/2026/12/01/i-dont-know-why-youre/",
+				"tags": ["Longform","podcast"]
+			},
+			{
+				"id": "http://cjhubbs.micro.blog/2026/11/30/a-quote-in-a-laypersonlevel/",
+				
+				"content_html": "<p>A quote in a layperson-level theology book <a href=\"https://chrishubbs.com/2026/11/27/elizabeth-johnson-on-evolution-and/\">I shared last week</a> drove me to read a very not-layperson-level theology book this week (Kathryn Tanner&rsquo;s <a href=\"https://www.cambridge.org/core/books/christ-the-key/F068A5952A12D85660699F16DC2589EE\"><em>Christ The Key</em></a>). I&rsquo;m definitely a layperson and it&rsquo;s good stuff but rather slow going.</p>\n",
+				"content_text": "A quote in a layperson-level theology book [I shared last week](https://chrishubbs.com/2026/11/27/elizabeth-johnson-on-evolution-and/) drove me to read a very not-layperson-level theology book this week (Kathryn Tanner's [_Christ The Key_](https://www.cambridge.org/core/books/christ-the-key/F068A5952A12D85660699F16DC2589EE)). I'm definitely a layperson and it's good stuff but rather slow going.\n",
+				"date_published": "2026-11-30T21:03:06-06:00",
+				"url": "https://chrishubbs.com/2026/11/30/a-quote-in-a-laypersonlevel/",
+				"tags": ["Microposts"]
+			},
+			{
 				"id": "http://cjhubbs.micro.blog/2026/11/30/i-dont-know-why-youre/",
 				"title": "I Don't Know Why You're Listening To This #38: Thanksgiving Weekend Recap",
 				"content_html": "<p>No turkey was had. And that was fine.</p>\n<p><audio controls=\"controls\" src=\"https://chrishubbs.com/uploads/2026/2026-11-30-podcast-38.mp3\" preload=\"metadata\"></audio></p>\n<p><a href=\"https://chrishubbs.com/transcripts/2026/11/30/3443.html\" class=\"transcript_link\">Transcript</a></p>\n",
