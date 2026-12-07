@@ -7,6 +7,24 @@
 	"items": [
 		
 			{
+				"id": "http://cjhubbs.micro.blog/2026/12/06/reads-a-conspiracy-of-faith/",
+				
+				"content_html": "<img src=\"https://cdn.micro.blog/books/9780142180815/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n<p>2026 Reads: <a href=\"https://micro.blog/books/9780142180815\">A Conspiracy of Faith</a> by Jussi Adler-Olsen 📚</p>\n",
+				"content_text": "<img src=\"https://cdn.micro.blog/books/9780142180815/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n\n2026 Reads: [A Conspiracy of Faith](https://micro.blog/books/9780142180815) by Jussi Adler-Olsen 📚\n",
+				"date_published": "2026-12-06T20:05:57-06:00",
+				"url": "https://chrishubbs.com/2026/12/06/reads-a-conspiracy-of-faith/",
+				"tags": ["Microposts"]
+			},
+			{
+				"id": "http://cjhubbs.micro.blog/2026/12/05/reads-christ-the-key-by/",
+				
+				"content_html": "<img src=\"https://cdn.micro.blog/books/9780521732772/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n<p>2026 Reads: <a href=\"https://micro.blog/books/9780521732772\">Christ the Key</a> by Kathryn Tanner 📚</p>\n",
+				"content_text": "<img src=\"https://cdn.micro.blog/books/9780521732772/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n\n2026 Reads: [Christ the Key](https://micro.blog/books/9780521732772) by Kathryn Tanner 📚\n",
+				"date_published": "2026-12-05T17:44:43-06:00",
+				"url": "https://chrishubbs.com/2026/12/05/reads-christ-the-key-by/",
+				"tags": ["Microposts"]
+			},
+			{
 				"id": "http://cjhubbs.micro.blog/2026/12/03/i-have-watched-quite-a/",
 				
 				"content_html": "<p>I have watched quite a bit of Nebraska volleyball this year&hellip; nice to have one of the Cornhusker teams be good! Now watching some other teams in the tournament I am amazed by just how good the Huskers are by comparison. This is a nat&rsquo;l tourney game and it still feels so SLOW.</p>\n",
@@ -45,8 +63,8 @@
 			{
 				"id": "http://cjhubbs.micro.blog/2026/12/01/i-dont-know-why-youre/",
 				"title": "I Don't Know Why You're Listening to This #39: Wish Lists",
-				"content_html": "<p>I&rsquo;m&hellip; not so good at actually using my wish lists.</p>\n<p><audio controls=\"controls\" src=\"https://chrishubbs.com/uploads/2026/2026-12-01-podcast-39.mp3\" preload=\"metadata\"></audio></p>\n<p><a href=\"https://chrishubbs.com/transcripts/2026/12/01/3447.html\" class=\"transcript_link\">Transcript</a></p>\n",
-				"content_text": "I'm... not so good at actually using my wish lists.\n\n<audio controls=\"controls\" src=\"https://chrishubbs.com/uploads/2026/2026-12-01-podcast-39.mp3\" preload=\"metadata\"></audio>\n\n<a href=\"https://chrishubbs.com/transcripts/2026/12/01/3447.html\" class=\"transcript_link\">Transcript</a>\n",
+				"content_html": "<p>I&rsquo;m&hellip; not so good at actually using my wish lists.</p>\n<p><audio controls=\"controls\" src=\"https://cdn.uploads.micro.blog/551/2026/2026-12-01-podcast-39.mp3\" preload=\"metadata\"></audio></p>\n<p><a href=\"https://chrishubbs.com/transcripts/2026/12/01/3447.html\" class=\"transcript_link\">Transcript</a></p>\n",
+				"content_text": "I'm... not so good at actually using my wish lists.\n\n<audio controls=\"controls\" src=\"https://cdn.uploads.micro.blog/551/2026/2026-12-01-podcast-39.mp3\" preload=\"metadata\"></audio>\n\n<a href=\"https://chrishubbs.com/transcripts/2026/12/01/3447.html\" class=\"transcript_link\">Transcript</a>\n",
 				"date_published": "2026-12-01T07:49:25-06:00",
 				"url": "https://chrishubbs.com/2026/12/01/i-dont-know-why-youre/",
 				"tags": ["Longform","podcast"]
