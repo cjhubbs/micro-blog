@@ -7,6 +7,42 @@
 	"items": [
 		
 			{
+				"id": "http://cjhubbs.micro.blog/2026/12/15/reads-reliquary-by-lincoln-child/",
+				
+				"content_html": "<img src=\"https://cdn.micro.blog/books/9780765354952/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n<p>2026 Reads: <a href=\"https://micro.blog/books/9780765354952\">Reliquary</a> by Lincoln Child 📚</p>\n",
+				"content_text": "<img src=\"https://cdn.micro.blog/books/9780765354952/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n\n2026 Reads: [Reliquary](https://micro.blog/books/9780765354952) by Lincoln Child 📚\n",
+				"date_published": "2026-12-15T21:39:04-06:00",
+				"url": "https://chrishubbs.com/2026/12/15/reads-reliquary-by-lincoln-child/",
+				"tags": ["Microposts"]
+			},
+			{
+				"id": "http://cjhubbs.micro.blog/2026/12/15/i-dont-know-why-youre/",
+				"title": "I Don't Know Why You're Listening to This #48: Talking About Myself",
+				"content_html": "<p>Not gonna lie, it&rsquo;s kinda awkward.</p>\n<p><audio controls=\"controls\" src=\"https://chrishubbs.com/uploads/2026/2026-12-15-podcast-48.mp3\" preload=\"metadata\"></audio></p>\n<p><a href=\"https://chrishubbs.com/transcripts/2026/12/15/3507.html\" class=\"transcript_link\">Transcript</a></p>\n",
+				"content_text": "Not gonna lie, it's kinda awkward.\n\n<audio controls=\"controls\" src=\"https://chrishubbs.com/uploads/2026/2026-12-15-podcast-48.mp3\" preload=\"metadata\"></audio>\n\n<a href=\"https://chrishubbs.com/transcripts/2026/12/15/3507.html\" class=\"transcript_link\">Transcript</a>\n",
+				"date_published": "2026-12-15T08:48:55-06:00",
+				"url": "https://chrishubbs.com/2026/12/15/i-dont-know-why-youre/",
+				"tags": ["Longform","podcast"]
+			},
+			{
+				"id": "http://cjhubbs.micro.blog/2026/12/14/phew-a-little-scare-with/",
+				
+				"content_html": "<p>Phew, a little scare with my Synology that didn&rsquo;t come up from a reboot. Got it back running, suspect the power supply or one of the attached USB backup drives is at fault. New PS on order, USBs can wait until tomorrow. Really trying to delay network upgrades until we move next year.</p>\n",
+				"content_text": "Phew, a little scare with my Synology that didn't come up from a reboot. Got it back running, suspect the power supply or one of the attached USB backup drives is at fault. New PS on order, USBs can wait until tomorrow. Really trying to delay network upgrades until we move next year.\n",
+				"date_published": "2026-12-14T21:14:12-06:00",
+				"url": "https://chrishubbs.com/2026/12/14/phew-a-little-scare-with/",
+				"tags": ["Microposts"]
+			},
+			{
+				"id": "http://cjhubbs.micro.blog/2026/12/14/early-decision-from-georgetown-comes/",
+				
+				"content_html": "<p>Early Decision from Georgetown comes out at 6pm Eastern today. The stress in my daughter&rsquo;s voice is quite evident. G&rsquo;town has been her top choice for 3 years now. A &rsquo;no&rsquo; today doesn&rsquo;t mean full &rsquo;no&rsquo;, but it does mean &lsquo;wait until April to find out&rsquo;. Oof.</p>\n",
+				"content_text": "Early Decision from Georgetown comes out at 6pm Eastern today. The stress in my daughter's voice is quite evident. G'town has been her top choice for 3 years now. A 'no' today doesn't mean full 'no', but it does mean 'wait until April to find out'. Oof.\n",
+				"date_published": "2026-12-14T15:18:20-06:00",
+				"url": "https://chrishubbs.com/2026/12/14/early-decision-from-georgetown-comes/",
+				"tags": ["Microposts"]
+			},
+			{
 				"id": "http://cjhubbs.micro.blog/2026/12/14/i-dont-know-why-youre/",
 				"title": "I Don't Know Why You're Listening to This #47: When Principles Meet Reality",
 				"content_html": "<p>Dealing with reality where the rubber meets the road.</p>\n<p><audio controls=\"controls\" src=\"https://chrishubbs.com/uploads/2026/2026-12-14-podcast-47.mp3\" preload=\"metadata\"></audio></p>\n<p><a href=\"https://chrishubbs.com/transcripts/2026/12/14/3504.html\" class=\"transcript_link\">Transcript</a></p>\n",
@@ -45,8 +81,8 @@
 			{
 				"id": "http://cjhubbs.micro.blog/2026/12/13/microblog-winterinfocus-handmade-this-christmas/",
 				
-				"content_html": "<p>Micro.blog #WinterInFocus: Handmade. This Christmas card arrived yesterday from our niece!</p>\n<img src=\"uploads/2026/4ac9a4ed8209464ebf97cef419f49299.jpg\" width=\"449\" height=\"600\" alt=\"A handmade Christmas card saying &quot;snow days are the best days&quot;\">\n",
-				"content_text": "Micro.blog #WinterInFocus: Handmade. This Christmas card arrived yesterday from our niece!\n\n<img src=\"uploads/2026/4ac9a4ed8209464ebf97cef419f49299.jpg\" width=\"449\" height=\"600\" alt=\"A handmade Christmas card saying &quot;snow days are the best days&quot;\">\n",
+				"content_html": "<p>Micro.blog #WinterInFocus: Handmade. This Christmas card arrived yesterday from our niece!</p>\n<img src=\"https://cdn.uploads.micro.blog/551/2026/4ac9a4ed8209464ebf97cef419f49299.jpg\" width=\"449\" height=\"600\" alt=\"A handmade Christmas card saying &quot;snow days are the best days&quot;\">\n",
+				"content_text": "Micro.blog #WinterInFocus: Handmade. This Christmas card arrived yesterday from our niece!\n\n<img src=\"https://cdn.uploads.micro.blog/551/2026/4ac9a4ed8209464ebf97cef419f49299.jpg\" width=\"449\" height=\"600\" alt=\"A handmade Christmas card saying &quot;snow days are the best days&quot;\">\n",
 				"date_published": "2026-12-13T12:45:37-06:00",
 				"url": "https://chrishubbs.com/2026/12/13/microblog-winterinfocus-handmade-this-christmas/",
 				"tags": ["Microposts"]
@@ -171,8 +207,8 @@
 			{
 				"id": "http://cjhubbs.micro.blog/2026/12/07/i-dont-know-why-youre/",
 				"title": "I Don't Know Why You're Listening to This #42: Gratitude",
-				"content_html": "<p>A little effort to be grateful can go a long way&hellip;</p>\n<p><audio controls=\"controls\" src=\"https://chrishubbs.com/uploads/2026/2026-12-07-podcast-42.mp3\" preload=\"metadata\"></audio></p>\n<p><a href=\"https://chrishubbs.com/transcripts/2026/12/07/3474.html\" class=\"transcript_link\">Transcript</a></p>\n",
-				"content_text": "A little effort to be grateful can go a long way...\n\n<audio controls=\"controls\" src=\"https://chrishubbs.com/uploads/2026/2026-12-07-podcast-42.mp3\" preload=\"metadata\"></audio>\n\n<a href=\"https://chrishubbs.com/transcripts/2026/12/07/3474.html\" class=\"transcript_link\">Transcript</a>\n",
+				"content_html": "<p>A little effort to be grateful can go a long way&hellip;</p>\n<p><audio controls=\"controls\" src=\"https://cdn.uploads.micro.blog/551/2026/2026-12-07-podcast-42.mp3\" preload=\"metadata\"></audio></p>\n<p><a href=\"https://chrishubbs.com/transcripts/2026/12/07/3474.html\" class=\"transcript_link\">Transcript</a></p>\n",
+				"content_text": "A little effort to be grateful can go a long way...\n\n<audio controls=\"controls\" src=\"https://cdn.uploads.micro.blog/551/2026/2026-12-07-podcast-42.mp3\" preload=\"metadata\"></audio>\n\n<a href=\"https://chrishubbs.com/transcripts/2026/12/07/3474.html\" class=\"transcript_link\">Transcript</a>\n",
 				"date_published": "2026-12-07T09:00:23-06:00",
 				"url": "https://chrishubbs.com/2026/12/07/i-dont-know-why-youre/",
 				"tags": ["Longform","podcast"]
